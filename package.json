@@ -1,0 +1,9 @@
+{
+  "name": "head-spa-netlify-github-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Netlify-ready static head spa website starter",
+  "scripts": {
+    "start": "python -m http.server 8888"
+  }
+}

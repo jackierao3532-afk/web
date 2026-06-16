@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sakura Head Spa — Japanese-inspired head spa website</title>
+  <meta name="description" content="A Netlify-ready head spa website with treatments, booking, gift cards, journeys, blog search, eligibility, contact and locations." />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <div class="announcement" id="announcement">
+    <span>New client offer: complimentary scalp consultation with selected rituals.</span>
+    <button aria-label="Close announcement" id="close-announcement">×</button>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a href="/" class="brand" data-link>
+      <span class="brand-mark">櫻</span>
+      <span>Sakura Head Spa</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="/treatments" data-link>Treatments</a>
+      <a href="/gifts" data-link>Gift Cards</a>
+      <a href="/journeys" data-link>Journeys</a>
+      <a href="/products" data-link>Products</a>
+      <a href="/health-eligibility" data-link>Health Eligibility</a>
+      <a href="/story" data-link>Our Story</a>
+      <a href="/contact" data-link>Contact</a>
+    </nav>
+    <a class="book-button" href="/booking" data-link>Book now</a>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="/" data-link>
+        <span class="brand-mark">櫻</span>
+        <span>Sakura Head Spa</span>
+      </a>
+      <p class="footer-copy">A polished head spa website starter. Replace the demo content, prices, images and locations with your own business information.</p>
+    </div>
+    <div>
+      <h3>Website</h3>
+      <a href="/blog" data-link>Blog</a>
+      <a href="/faq" data-link>FAQs</a>
+      <a href="/privacy" data-link>Privacy Policy</a>
+      <a href="/terms" data-link>Terms & Conditions</a>
+    </div>
+    <div>
+      <h3>Locations</h3>
+      <a href="/locations/melbourne" data-link>Melbourne</a>
+      <a href="/locations/sydney" data-link>Sydney</a>
+      <a href="/locations/brisbane" data-link>Brisbane</a>
+      <a href="/contact" data-link>Contact</a>
+    </div>
+    <div>
+      <h3>Connect</h3>
+      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Sakura Head Spa. Demo project for Netlify.</p>
+  </footer>
+
+  <!-- Netlify needs static forms present in HTML to detect them during deploy. The visible forms are rendered by JavaScript. -->
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="contact" />
+    <input name="name" />
+    <input name="email" />
+    <textarea name="message"></textarea>
+  </form>
+
+  <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="booking" />
+    <input name="name" />
+    <input name="email" />
+    <input name="phone" />
+    <input name="treatment" />
+    <input name="location" />
+    <input name="preferred-date" />
+    <input name="preferred-time" />
+    <textarea name="notes"></textarea>
+  </form>
+
+  <form name="gift-card" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="gift-card" />
+    <input name="buyer-name" />
+    <input name="buyer-email" />
+    <input name="recipient-name" />
+    <input name="amount" />
+    <textarea name="message"></textarea>
+  </form>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
